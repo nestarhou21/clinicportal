@@ -1,0 +1,55 @@
+import { NotificationItem } from '../types';
+
+export const mockNotifications: NotificationItem[] = [
+  {
+    id: 'notif-1001',
+    category: 'Order',
+    title: 'Order Status',
+    message: 'Order 1000012177 has been placed. Please review and update the order status.',
+    time: 'Today 08:50',
+    isRead: false,
+    statusTag: 'New',
+  },
+  {
+    id: 'notif-1002',
+    category: 'Order',
+    title: 'Order Status',
+    message: 'Order 1000012161 has been placed. Please review and update the order status.',
+    time: 'Today 03:09',
+    isRead: false,
+    statusTag: 'New',
+  },
+  {
+    id: 'notif-1003',
+    category: 'Order',
+    title: 'Order Status',
+    message: 'Order 1000012160 has been canceled.',
+    time: 'Today 03:08',
+    isRead: true,
+    statusTag: 'Canceled',
+  },
+  {
+    id: 'notif-1004',
+    category: 'LinkTalk',
+    title: 'New Message',
+    message: 'Lab Admin replied to Case #1000011871.',
+    time: 'Yesterday 21:12',
+    isRead: false,
+  },
+  {
+    id: 'notif-1005',
+    category: 'Payment',
+    title: 'Payment Completed',
+    message: 'Invoice #847 has been paid and reconciled.',
+    time: 'Yesterday 17:45',
+    isRead: true,
+  },
+  {
+    id: 'notif-1006',
+    category: 'User',
+    title: 'Account',
+    message: 'Your profile was updated successfully.',
+    time: 'Jan 09 10:12',
+    isRead: true,
+  },
+];
